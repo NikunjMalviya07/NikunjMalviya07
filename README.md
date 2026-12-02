@@ -4,8 +4,8 @@
 
 <div align="center">
 
-I build web applications with the MERN stack and practise data structures and algorithms in C++ and Java.<br/>
-My main interests are backend development and system design.
+Full-stack developer focused on building reliable, scalable web applications.<br/>
+Strong foundation in backend engineering, system design and Data Structures &amp; Algorithms (DSA).
 
 <br/>
 
@@ -51,7 +51,9 @@ My main interests are backend development and system design.
     </td>
     <td align="center" valign="top">
       <sub><b>TOOLS</b></sub><br/><br/>
-      <img src="https://skillicons.dev/icons?i=git,github,postman,figma,vercel&theme=dark" alt="Tools" />
+      <img src="https://skillicons.dev/icons?i=postman,figma,vercel&theme=dark" alt="Tools" /><br/><br/>
+      <img src="https://img.shields.io/badge/JWT-1A1F2E?style=flat-square&logo=jsonwebtokens&logoColor=E6EDF3" alt="JWT" />
+      <img src="https://img.shields.io/badge/Render-1A1F2E?style=flat-square&logo=render&logoColor=E6EDF3" alt="Render" />
     </td>
   </tr>
 </table>
